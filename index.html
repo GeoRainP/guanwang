@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoRainLauncher – 官方网站</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="../ICON.ico" type="image/x-icon">
+</head>
+<body>
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <img src="../ICON.ico" alt="" class="nav-icon" id="navIcon">
+        <span class="nav-brand">GeoRain<span class="accent">Launcher</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#features">功能</a></li>
+        <li><a href="#showcase">展示</a></li>
+        <li><a href="#download">下载</a></li>
+        <li><a href="#about">关于</a></li>
+      </ul>
+      <a href="#download" class="nav-btn">立即下载</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">v2.0 全新发布</div>
+      <h1 class="hero-title">
+        <span class="line line-1">跨越边界</span>
+        <span class="line line-2 accent-text"><span id="typedText"></span><span class="cursor">|</span></span>
+        <span class="line line-3">一站式游戏启动解决方案</span>
+      </h1>
+      <p class="hero-desc">
+        轻量 · 便携 · 免安装 · 多游戏统一管理<br>
+        资源完整性验证 | 智能缓存池 | 一键恢复
+      </p>
+      <div class="hero-actions">
+        <a href="#download" class="btn btn-primary btn-glow">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          下载启动器
+        </a>
+        <a href="#features" class="btn btn-outline">了解更多</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="6">0</span><span class="stat-label">支持游戏</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="100">0</span><span class="stat-label">% 便携</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="0">0</span><span class="stat-label">安装依赖</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>向下滚动</span>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES SECTION ============ -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">核心功能</span>
+        <h2 class="section-title">为玩家而生的<strong>智能启动器</strong></h2>
+        <p class="section-desc">每一个功能都经过精心打磨，只为带来最纯粹的游戏体验</p>
+      </div>
+      <div class="features-grid">
+        <!-- Feature Card 1 -->
+        <div class="feature-card" data-aos="fade-up">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+          </div>
+          <h3>闪电启动</h3>
+          <p>免安装便携设计，双击即运行。无需等待冗长的安装过程，不写入注册表，无系统残留。</p>
+        </div>
+        <!-- Feature Card 2 -->
+        <div class="feature-card" data-aos="fade-up" data-delay="100">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+          </div>
+          <h3>多游戏管理</h3>
+          <p>统一管理多个游戏配置，一键切换游戏环境。自动扫描识别可执行文件，灵活配置资源路径。</p>
+        </div>
+        <!-- Feature Card 3 -->
+        <div class="feature-card" data-aos="fade-up" data-delay="200">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+          </div>
+          <h3>完整性校验</h3>
+          <p>启动前自动验证所有资源文件的完整性与哈希值，缺失或损坏的资源智能修复。</p>
+        </div>
+        <!-- Feature Card 4 -->
+        <div class="feature-card" data-aos="fade-up" data-delay="300">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+          </div>
+          <h3>智能缓存池</h3>
+          <p>构建本地资源缓存池，跨游戏共享通用文件。大幅减少重复下载，节省带宽与时间。</p>
+        </div>
+        <!-- Feature Card 5 -->
+        <div class="feature-card" data-aos="fade-up" data-delay="400">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+          </div>
+          <h3>自动修复</h3>
+          <p>缓存 → 备份源 → 网络下载三级恢复机制。资源异常时全自动修复链路，无需手动干预。</p>
+        </div>
+        <!-- Feature Card 6 -->
+        <div class="feature-card" data-aos="fade-up" data-delay="500">
+          <div class="feature-icon-wrap">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            </div>
+          </div>
+          <h3>高度可定制</h3>
+          <p>自定义动态壁纸背景、书签快捷入口、多标签公告面板。打造专属于你的游戏门户。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOWCASE SECTION ============ -->
+  <section class="showcase" id="showcase">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">界面预览</span>
+        <h2 class="section-title">精美界面 <strong>一眼即爱上</strong></h2>
+        <p class="section-desc">深空主题设计语言，沉浸式视觉体验</p>
+      </div>
+      <div class="showcase-wrapper">
+        <div class="showcase-frame">
+          <div class="frame-dots">
+            <span class="dot dot-close"></span>
+            <span class="dot dot-min"></span>
+            <span class="dot dot-max"></span>
+          </div>
+          <div class="frame-content" id="frameContent">
+            <div class="mock-launcher">
+              <div class="mock-sidebar">
+                <div class="mock-sidebar-header">
+                  <div class="mock-logo-sm"></div>
+                  <span>GeoRain</span>
+                </div>
+                <div class="mock-game-list">
+                  <div class="mock-game-item active">
+                    <div class="mock-game-icon"></div>
+                    <span>终末地</span>
+                  </div>
+                  <div class="mock-game-item">
+                    <div class="mock-game-icon"></div>
+                    <span>原神</span>
+                  </div>
+                  <div class="mock-game-item">
+                    <div class="mock-game-icon"></div>
+                    <span>星铁</span>
+                  </div>
+                </div>
+              </div>
+              <div class="mock-main">
+                <div class="mock-topbar">
+                  <div class="mock-window-controls">
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="mock-hero-area">
+                  <div class="mock-hero-title">明日方舟：终末地</div>
+                  <div class="mock-hero-subtitle">Arknights: Endfield</div>
+                  <div class="mock-btn-launch">
+                    <div class="mock-btn-glow"></div>
+                    <span>启动游戏</span>
+                  </div>
+                </div>
+                <div class="mock-news-bar">
+                  <div class="mock-news-item"></div>
+                  <div class="mock-news-item short"></div>
+                  <div class="mock-news-item shorter"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="frame-glow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DOWNLOAD SECTION ============ -->
+  <section class="download" id="download">
+    <div class="container">
+      <div class="download-card">
+        <div class="download-bg-effects">
+          <div class="dl-orb dl-orb-1"></div>
+          <div class="dl-orb dl-orb-2"></div>
+        </div>
+        <div class="download-content">
+          <span class="section-tag">免费下载</span>
+          <h2 class="download-title">获取 <strong>GeoRainLauncher</strong></h2>
+          <p class="download-desc">单文件便携版本，解压即用，无需安装任何运行时环境</p>
+          <div class="download-info-grid">
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+              <span>Windows 10/11 x64</span>
+            </div>
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>~170 MB (单EXE)</span>
+            </div>
+            <div class="info-item">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <span>免安装 / 无残留</span>
+            </div>
+          </div>
+          <a href="../out/GeoRainLauncher.exe" class="btn btn-primary btn-lg btn-glow download-btn" id="downloadBtn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            下载 GeoRainLauncher.exe
+          </a>
+          <p class="download-note">* 构建后自动生成于 out/ 目录</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / FOOTER ============ -->
+  <footer class="footer" id="about">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="../ICON.ico" alt="">
+            <span>GeoRain<strong>Launcher</strong></span>
+          </div>
+          <p>基于 Electron 的跨平台游戏启动器解决方案<br>灵感源自对完美游戏体验的追求</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>产品</h4>
+          <ul>
+            <li><a href="#features">功能特性</a></li>
+            <li><a href="#showcase">界面预览</a></li>
+            <li><a href="#download">立即下载</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>技术栈</h4>
+          <ul>
+            <li>Electron 27</li>
+            <li>electron-store</li>
+            <li>原生 Node.js</li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>相关链接</h4>
+          <ul>
+            <li><a href="https://endfield.hypergryph.com/" target="_blank" rel="noopener">终末地官网</a></li>
+            <li><a href="https://www.electronjs.org/" target="_blank" rel="noopener">Electron</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 GeoRainLauncher. All rights reserved.</p>
+        <p class="footer-sub">Made with passion for gaming.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
